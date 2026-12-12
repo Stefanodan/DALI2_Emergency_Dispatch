@@ -577,8 +577,8 @@ via its pre-built Docker image ([`lollix91/dali2`](https://hub.docker.com/r/loll
 local SWI-Prolog or Redis installation is needed — Docker Compose starts everything.
 
 ```sh
-git clone https://github.com/Stefanodan/DALI2_Emergency_dispatch.git
-cd DALI2_Emergency_dispatch
+git clone https://github.com/Stefanodan/DALI2_Emergency_Dispatch.git
+cd DALI2_Emergency_Dispatch
 
 docker pull lollix91/dali2:latest
 python generate.py
