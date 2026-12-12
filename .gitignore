@@ -1,0 +1,30 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# --- Local working material (not part of the deliverable) ---
+source_dali/
+*.bak
+*.bak.pl
+scratch/
+tmp/
+
+# --- Run logs (only the reference baseline is kept) ---
+*.log
+!baseline_dali2.log
+
+# --- Local development tools ---
+.claude/
+.cursor/
+.aider*
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp

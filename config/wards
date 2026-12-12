@@ -1,0 +1,5 @@
+% pattern -> ward(ward_name, [nurses, doctors, resuscitators])
+ward(cardiology, [4, 2, 2]).
+ward(surgery, [0, 1, 1]).
+ward(icu, [4, 2, 2]).
+ward(pediatrics, [2, 1, 1]).

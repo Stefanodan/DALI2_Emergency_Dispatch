@@ -1,0 +1,9 @@
+% pattern -> patient(patient_name, ward_of_stay)
+patient(p1,cardiology).
+patient(p3,cardiology).
+patient(p2,surgery).
+patient(p5,surgery).
+patient(p4,icu).
+patient(p6,pediatrics).
+patient(p7,pediatrics).
+patient(p8,surgery).
